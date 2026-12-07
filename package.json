@@ -1,0 +1,35 @@
+{
+  "name": "@kabinet/theme-ledger",
+  "version": "0.1.0",
+  "description": "Ledger: a paper-and-ink theme for the kabinet panel, installed at runtime, no rebuild.",
+  "license": "MIT",
+  "homepage": "https://kabinethq.com/guide/frontend#themes",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kabinethq/theme-ledger.git"
+  },
+  "keywords": [
+    "kabinet",
+    "theme",
+    "css"
+  ],
+  "type": "module",
+  "exports": {
+    "./theme.css": "./src/theme.css"
+  },
+  "sideEffects": [
+    "*.css"
+  ],
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "files": [
+    "src",
+    "build.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
