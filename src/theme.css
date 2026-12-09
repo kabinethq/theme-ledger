@@ -56,6 +56,9 @@
     border-left-color: var(--panel-accent); font-weight: 600; background: color-mix(in srgb, var(--panel-accent) 9%, transparent);
   }
   .panel-nav [data-part='group-label'] { font-size: 0.7rem; letter-spacing: 0.1em; }
+  /* In a group the bar's track is a rule in the margin; the open page inks it. */
+  .panel-nav [data-part='group'] > :not([data-part='group-label'], [data-part='divider']) { border-left: 3px solid var(--panel-border); }
+  .panel-nav [data-part='group'] > [data-part='link'][data-state='active'] { border-left-color: var(--panel-accent); }
 
   /* Cards: no lift, an ink rule on top. A card inside a card has no frame (the panel's rule, kept). */
   .panel-card { border-top: 2px solid var(--ledger-ink); border-radius: var(--panel-radius); }
