@@ -5,12 +5,16 @@ instead of shadows, serif headings, small-caps labels, monospaced figures in tab
 table. Light and dark, system fonts only, no JavaScript. It is also the example theme: copy `src/theme.css` to
 start your own.
 
-Not on npm yet: install it from this repository.
-
 ## Install at runtime
 
 The theme is plain CSS, so it needs no rebuild of the panel and no Vue version to match. The panel loads only
-the chosen theme's file (with its SRI hash), so an unused theme costs nothing.
+the chosen theme's file (with its SRI hash), so an unused theme costs nothing. With Laravel:
+
+```sh
+php artisan kabinet:plugin install @kabinet/theme-ledger
+```
+
+Elsewhere, build it into the panel's plugins folder:
 
 ```sh
 KABINET_PLUGIN_DIR=/path/to/panel/public/plugins/ledger node build.mjs
