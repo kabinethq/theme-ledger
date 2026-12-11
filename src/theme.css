@@ -90,7 +90,7 @@
 
   /* The table: a ledger. An ink rule under the head, hairlines between rows, every other row tinted, figures in mono. */
   /* Block padding only: the panel pads a cell's sides for its pencil on a touch screen. */
-  .panel-table tbody tr:not([data-part='empty']) td { padding-block: 7px; }
+  :root { --panel-row-pad: 7px; }
   .panel-table thead th {
     padding-block: 8px; background: none; border-radius: 0; border-bottom: 2px solid var(--ledger-ink);
     font-size: 0.7rem; letter-spacing: 0.08em; color: var(--panel-text);
