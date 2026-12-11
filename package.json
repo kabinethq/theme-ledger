@@ -1,6 +1,6 @@
 {
   "name": "@kabinet/theme-ledger",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Ledger: a paper-and-ink theme for the kabinet panel, installed at runtime, no rebuild.",
   "license": "MIT",
   "homepage": "https://kabinethq.com/guide/frontend#themes",
